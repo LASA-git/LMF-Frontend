@@ -158,7 +158,7 @@ export const es = {
     paragraphs: [
       'Gran parte de la asistencia que necesitamos para operar los Servicios de Salud LMF la brindan los médicos, las enfermeras practicantes, los asistentes médicos, las enfermeras tituladas, los fisioterapeutas y todo el resto del personal de apoyo, que ofrecen su tiempo como voluntarios para atender a los pacientes que acuden a nosotros. Sabemos que los Servicios de Salud LMF contarán con el apoyo de personas que por su propia voluntad se movilizan para brindar asistencia.',
       'Agradecemos toda la generosidad de todos nuestros voluntarios, así como de los numerosos donantes privados e institucionales que hacen posible este trabajo.',
-      'Si desea ayudar a LASA Medical Foundation Inc. de alguna manera, puede contactarnos en info@lasamedical.org.',
+      'Si desea ayudar a LASA Medical Foundation Inc. de alguna manera, puede contactarnos en admin@lasamedical.org.',
     ],
   },
   services: {

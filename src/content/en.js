@@ -158,7 +158,7 @@ export const en = {
     paragraphs: [
       'Much of the assistance we need to operate LMF Healthcare Services is provided by the physicians, nurse practitioners, physician assistants, registered nurses, physical therapists, and all the other support staff who volunteer their time to serve the patients who come to us. We know that LMF Healthcare Services will be supported by people who of their own accord are moved to provide assistance.',
       'We appreciate all the generosity of our volunteers as well as the many private and institutional donors who make this work possible.',
-      'If you would like to help the LASA Medical Foundation Inc. in some way, you can contact us at info@lasamedical.org.',
+      'If you would like to help the LASA Medical Foundation Inc. in some way, you can contact us at admin@lasamedical.org.',
     ],
   },
   services: {
