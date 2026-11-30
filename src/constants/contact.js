@@ -13,6 +13,8 @@ export const CONTACT = {
   medicalDirectorEmailHref: 'mailto:medicaldirector@lasamedical.org',
   medicalDirectorEmailLabel: 'medicaldirector@lasamedical.org',
   paypalDonateUrl: 'https://www.paypal.com/donate/?hosted_button_id=YMLTNLEZ8K3ZC',
+  healowBookingUrl:
+    'https://healow.com/apps/jsp/webview/openaccess/widgets/uc/ucFacility.jsp?apu_id=343544&facility_id=2',
   volunteerFormUrl: '',
   facebookUrl: 'https://m.facebook.com/loveallserveallne/',
   mapsEmbedUrl: 'https://www.google.com/maps?q=40+Old+Ferry+Road,+Lowell,+MA+01854&output=embed',

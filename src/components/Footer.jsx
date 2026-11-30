@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { CONTACT } from '../constants/contact';
-import ContactActions from './ContactActions';
 import LogoWordmark from './LogoWordmark';
 
 export default function Footer({ content }) {
@@ -43,12 +42,21 @@ export default function Footer({ content }) {
           <h3 className="mb-5 text-lg font-bold text-lasa-700">{content.contact.title}</h3>
           <ul className="flex flex-col gap-3.5 text-base font-medium text-lasa-500">
             <li>
-              {CONTACT.addressLine1}
-              <br />
-              {CONTACT.addressLine2}
+              <a href={CONTACT.mapsOpenUrl} target="_blank" rel="noreferrer" className="hover:text-lasa-700">
+                {CONTACT.addressLine1}
+                <br />
+                {CONTACT.addressLine2}
+              </a>
             </li>
             <li>
-              <ContactActions iconOnly className="mt-1" />
+              <a href={CONTACT.phoneHref} className="hover:text-lasa-700">
+                {CONTACT.phoneLabel}
+              </a>
+            </li>
+            <li>
+              <a href={CONTACT.emailHref} className="hover:text-lasa-700">
+                {CONTACT.emailLabel}
+              </a>
             </li>
           </ul>
         </div>

@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="LASA Medical Foundation — free primary medical care grounded in Love All, Serve All."
+      content="LASA Medical Foundation, Inc. — free primary medical care in Lowell, MA. 40 Old Ferry Road, Lowell, MA 01854. Phone +1 978-788-1250. Love All, Serve All."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,10 +17,97 @@
       href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <title>LASA Medical Foundation</title>
+    <title>LASA Medical Foundation, Inc.</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalOrganization",
+        "name": "LASA Medical Foundation, Inc.",
+        "alternateName": ["LASA Medical Foundation", "LMF Healthcare Services"],
+        "telephone": "+1-978-788-1250",
+        "email": "info@lasamedical.org",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "40 Old Ferry Road",
+          "addressLocality": "Lowell",
+          "addressRegion": "MA",
+          "postalCode": "01854",
+          "addressCountry": "US"
+        }
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Static snapshot for crawlers that do not run JavaScript. React replaces #root when JS loads. -->
+    <div id="root">
+      <header>
+        <p><strong>LASA Medical Foundation, Inc.</strong></p>
+        <p>Selfless Service • Compassionate Care</p>
+        <nav>
+          <a href="/en">Home</a>
+          <a href="/en/team">Our Team</a>
+          <a href="/en/clinic">Healthcare Services</a>
+          <a href="/en/schedule">Book Now</a>
+          <a href="/en/getting-involved">Getting Involved</a>
+          <a href="/en/contact">Contact Us</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Welcome to LASA Medical Foundation, Inc.</h1>
+        <p>
+          LASA Medical Foundation, Inc. is a Massachusetts-based 501(c)(3) nonprofit organized to
+          provide free and low-cost healthcare to underserved people through volunteer-driven
+          healthcare services. No service is contingent on a patient’s ability to pay or insurance
+          status.
+        </p>
+        <p>
+          LMF Healthcare Services offers non-emergency primary care for adults with acute and
+          chronic conditions. We do not treat children at this time, and we do not have medications
+          or vaccines on site. Volunteer physicians, nurse practitioners, physician assistants,
+          registered nurses, physical therapists, and community members staff each service day
+          without salaries, so as much support as possible goes to patient care.
+        </p>
+        <p>
+          Many of those volunteers come from the Lowell community we serve. “Love All, Serve All”
+          is both our motto and the way our healthcare services operate: people give their time
+          because they want neighbors to have a place to turn for care.
+        </p>
+        <p>
+          <a href="/en/schedule">Book Now</a>
+          <a href="/en/getting-involved">Getting Involved</a>
+        </p>
+      </main>
+
+      <footer>
+        <h2>Contact Us</h2>
+        <p>
+          LASA Medical Foundation, Inc.<br />
+          40 Old Ferry Road<br />
+          Lowell, MA 01854
+        </p>
+        <p>
+          Phone:
+          <a href="tel:+19787881250">+1 978-788-1250</a>
+        </p>
+        <p>
+          Email:
+          <a href="mailto:info@lasamedical.org">info@lasamedical.org</a>
+        </p>
+        <p>
+          <a href="/en">Home</a>
+          <a href="/en/team">Our Team</a>
+          <a href="/en/clinic">Healthcare Services</a>
+          <a href="/en/schedule">Book Now</a>
+          <a href="/en/privacy">Privacy</a>
+          <a href="/en/getting-involved">Getting Involved</a>
+        </p>
+        <p>
+          Copyright © 2026 LASA Medical Foundation, Inc. is a federally recognized 501(c)(3)
+          non-profit organization. EIN: 42-2270643
+        </p>
+      </footer>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

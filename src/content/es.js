@@ -234,10 +234,11 @@ export const es = {
   },
   privacyPage: privacyPageEs,
   schedulePage: {
-    title: 'Horario',
+    title: 'Reservar ahora',
     comingSoon: 'Próximamente...',
-    intro:
-      'Los próximos días de servicios aparecen a continuación. El cupo es limitado. Al reservar se guarda un lugar mientras verifica su correo.',
+    intro: 'Elija un horario a continuación para reservar con los Servicios de Salud LMF.',
+    widgetTitle: 'Reservar una cita',
+    openWidget: 'Abrir la reserva en una nueva pestaña',
     empty: 'Aún no hay días de servicios publicados.',
     emptyNote: 'Vuelva a consultar más tarde, o contáctenos para conocer las fechas y horarios más recientes.',
     error: 'No se pudo cargar el horario. Inténtelo de nuevo en un momento.',
@@ -284,6 +285,6 @@ export const es = {
     linksTitle: 'Enlaces',
     donateIntro: 'Done, sea voluntario, aporte suministros o aliése con los Servicios de Salud LMF.',
     legal:
-      'LASA Medical Foundation es una organización sin fines de lucro 501(c)(3) reconocida a nivel federal. EIN: 42-2270643',
+      'LASA Medical Foundation, Inc. es una organización sin fines de lucro 501(c)(3) reconocida a nivel federal. EIN: 42-2270643',
   },
 };

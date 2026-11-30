@@ -234,10 +234,11 @@ export const en = {
   },
   privacyPage: privacyPageEn,
   schedulePage: {
-    title: 'Schedule',
+    title: 'Book Now',
     comingSoon: 'Coming Soon...',
-    intro:
-      'Upcoming service days are listed below. Capacity is limited. Claiming a spot holds it while you verify your email.',
+    intro: 'Choose a visit time below to book with LMF Healthcare Services.',
+    widgetTitle: 'Book an appointment',
+    openWidget: 'Open booking in a new tab',
     empty: 'No upcoming service days are published yet.',
     emptyNote: 'Please check back later, or contact us for the latest service dates and hours.',
     error: 'The schedule could not be loaded. Please try again shortly.',
@@ -283,6 +284,6 @@ export const en = {
     linksTitle: 'Quick Links',
     donateIntro: 'Give, volunteer, donate supplies, or partner with LMF Healthcare Services.',
     legal:
-      'LASA Medical Foundation is a federally recognized 501(c)(3) non-profit organization. EIN: 42-2270643',
+      'LASA Medical Foundation, Inc. is a federally recognized 501(c)(3) non-profit organization. EIN: 42-2270643',
   },
 };
