@@ -45,7 +45,7 @@ export const en = {
     secondaryCta: 'Getting Involved',
     teamCta: 'Our Team',
     paragraphs: [
-      'LASA Medical Foundation is a Massachusetts-based 501(c)(3) nonprofit organized to provide free and low-cost healthcare to underserved people through volunteer-driven healthcare services. No service is contingent on a patient’s ability to pay or insurance status.',
+      'LASA Medical Foundation, Inc. is a Massachusetts-based 501(c)(3) nonprofit organized to provide free and low-cost healthcare to underserved people through volunteer-driven healthcare services. No service is contingent on a patient’s ability to pay or insurance status.',
       'LMF Healthcare Services offers non-emergency primary care for adults with acute and chronic conditions. We do not treat children at this time, and we do not have medications or vaccines on site. Volunteer physicians, nurse practitioners, physician assistants, registered nurses, physical therapists, and community members staff each service day without salaries, so as much support as possible goes to patient care.',
       'Many of those volunteers come from the Lowell community we serve. “Love All, Serve All” is both our motto and the way our healthcare services operate: people give their time because they want neighbors to have a place to turn for care.',
     ],

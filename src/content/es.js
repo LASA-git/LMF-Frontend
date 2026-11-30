@@ -45,7 +45,7 @@ export const es = {
     secondaryCta: 'Involúcrate',
     teamCta: 'Nuestro equipo',
     paragraphs: [
-      'LASA Medical Foundation es una organización 501(c)(3) con sede en Massachusetts creada para brindar atención médica gratuita y de bajo costo a personas desatendidas mediante servicios de salud impulsados por voluntarios. Ningún servicio depende de la capacidad de pago ni del estado de seguro del paciente.',
+      'LASA Medical Foundation, Inc. es una organización 501(c)(3) con sede en Massachusetts creada para brindar atención médica gratuita y de bajo costo a personas desatendidas mediante servicios de salud impulsados por voluntarios. Ningún servicio depende de la capacidad de pago ni del estado de seguro del paciente.',
       'Los Servicios de Salud LMF ofrecen atención primaria que no es de emergencia para adultos con afecciones agudas y crónicas. Por ahora no atendemos a niños, y no tenemos medicamentos ni vacunas en el lugar. Médicos voluntarios, enfermeras practicantes, asistentes médicos, enfermeras registradas, fisioterapeutas y miembros de la comunidad atienden cada día de servicios sin salario, para que el mayor apoyo posible llegue a los pacientes.',
       'Muchos de esos voluntarios provienen de la comunidad de Lowell a la que servimos. “Amar a todos, servir a todos” es nuestro lema y la forma en que operan nuestros servicios de salud: las personas ofrecen su tiempo para que los vecinos tengan un lugar donde recibir atención.',
     ],
