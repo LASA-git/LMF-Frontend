@@ -8,7 +8,7 @@ export default function ScheduleFrame({ content, title, children, wide = false }
     : 'px-5 py-14 sm:px-8 lg:px-12 sm:py-20';
 
   return (
-    <div className="min-h-screen max-w-[100%] overflow-x-clip">
+    <div className={`min-h-screen max-w-[100%] ${wide ? 'overflow-x-visible' : 'overflow-x-hidden'}`}>
       <Header content={content} />
       <main className="pt-[4.5rem] sm:pt-24 lg:pt-28">
         <section className="relative overflow-hidden">

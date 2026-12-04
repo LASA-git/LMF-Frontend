@@ -238,6 +238,8 @@ export const en = {
     comingSoon: 'Coming Soon...',
     intro: 'Choose a visit time below to book with LMF Healthcare Services.',
     widgetTitle: 'Book an appointment',
+    bookHere: 'Book here',
+    widgetLoading: 'Loading the scheduler…',
     openWidget: 'Open booking in a new tab',
     empty: 'No upcoming service days are published yet.',
     emptyNote: 'Please check back later, or contact us for the latest service dates and hours.',

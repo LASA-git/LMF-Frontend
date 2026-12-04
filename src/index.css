@@ -30,6 +30,12 @@ body {
   overflow-x: clip;
 }
 
+html.healow-embed,
+html.healow-embed body,
+html.healow-embed #root {
+  overflow-x: visible;
+}
+
 .reveal-item {
   will-change: transform, opacity, filter;
   transition-property: transform, opacity, filter;

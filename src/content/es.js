@@ -238,6 +238,8 @@ export const es = {
     comingSoon: 'Próximamente...',
     intro: 'Elija un horario a continuación para reservar con los Servicios de Salud LMF.',
     widgetTitle: 'Reservar una cita',
+    bookHere: 'Reserve aquí',
+    widgetLoading: 'Cargando el horario…',
     openWidget: 'Abrir la reserva en una nueva pestaña',
     empty: 'Aún no hay días de servicios publicados.',
     emptyNote: 'Vuelva a consultar más tarde, o contáctenos para conocer las fechas y horarios más recientes.',
